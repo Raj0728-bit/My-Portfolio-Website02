@@ -16,7 +16,7 @@ npm run preview    # preview production dist/ locally
 ```
 
 ## Deploy Live
-Upload or deploy the generated `dist/` folder to **Vercel** (`npx vercel --prod`), **Netlify** (drag-and-drop `dist/`), or **GitHub Pages** (`vite.config.ts` uses `base: './'`).
+Deploy the generated `dist/` folder directly to **Vercel** (`npx vercel --prod`), **Netlify** (drag-and-drop `dist/`), or **GitHub Pages** (`vite.config.ts` uses `base: './'`).
 
 ## Edit Content
 All portfolio copy, projects, journey milestones, skills, achievements, certifications, and links live in `src/data.ts`, and your downloadable PDF sits at `public/resume.pdf`.
