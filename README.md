@@ -2,21 +2,24 @@
 
 A scroll-scrubbed portfolio built with Vite, React, TypeScript, GSAP, and Lenis. Features 240 transparent WebP motion frames layered behind and in front of editorial typography and interactive 3D sections.
 
-## Run Locally
+- **Live URL:** https://raj0728-bit.github.io/My-Portfolio-Website02/
+- **Branch Structure:**
+  - `source` — Editable React + Vite + TypeScript source code and GitHub Actions auto-build workflow (`.github/workflows/deploy.yml`).
+  - `main` — Production `dist/` bundle served directly by GitHub Pages.
+
+## Run Locally (on `source` branch)
 ```bash
 npm install
 npm run dev        # http://localhost:5173
 ```
 
-## Production Build & Preview
+## Production Build & Checks
 ```bash
-npm run lint
+npm run lint       # oxlint
+npm run typecheck  # tsc -b (strict)
 npm run build      # outputs static bundle to dist/
 npm run preview    # preview production dist/ locally
 ```
 
-## Deploy Live
-Deploy the generated `dist/` folder directly to **Vercel** (`npx vercel --prod`), **Netlify** (drag-and-drop `dist/`), or **GitHub Pages** (`vite.config.ts` uses `base: './'`).
-
 ## Edit Content
-All portfolio copy, projects, journey milestones, skills, achievements, certifications, and links live in `src/data.ts`, and your downloadable PDF sits at `public/resume.pdf`.
+All portfolio copy, projects, journey milestones, skills, achievements, certifications, and links live in `src/data.ts`, and your downloadable PDF sits at `public/resume.pdf`. Pushing to `source` automatically lints, typechecks, builds `dist/`, and updates `main` for GitHub Pages.
